@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SMB-Integrator | Business Central extensions for small and mid-sized businesses</title>
-<meta name="description" content="SMB-Integrator builds extensions for Microsoft Dynamics 365 Business Central: Reorder Portal, ActNxt Sales AI, Field Service and RelationTracker. Built on BC, deployed in your own Azure environment.">
+<title>SMB-Integrator | OverSight: run the business, not the chase</title>
+<meta name="description" content="SMB-Integrator builds OverSight, the management layer for small and mid-sized businesses. See who owns what across people, suppliers and systems, and keep control without chasing every detail.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://smb-integrator.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SMB-Integrator">
-<meta property="og:title" content="Make Business Central finally work the way you do">
-<meta property="og:description" content="SMB-Integrator builds extensions for Microsoft Dynamics 365 Business Central: Reorder Portal, ActNxt Sales AI, Field Service and RelationTracker. Built on BC, deployed in your own Azure environment.">
+<meta property="og:title" content="Run the business, not the chase. OverSight by SMB-Integrator">
+<meta property="og:description" content="SMB-Integrator builds OverSight, the management layer for small and mid-sized businesses. See who owns what across people, suppliers and systems, and keep control without chasing every detail.">
 <meta property="og:url" content="https://smb-integrator.com/">
 <meta property="og:image" content="https://smb-integrator.com/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="./assets/css/site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SMB-Integrator","url":"https://smb-integrator.com/","logo":"https://smb-integrator.com/assets/img/logo-full.png","email":"lars.madsen@crm-integrator.com","telephone":"+4542484915","address":{"@type":"PostalAddress","streetAddress":"11 Triq Lorenzo Gafa, Alpha Court FL3","postalCode":"SGW1840","addressLocality":"Siggiewi","addressCountry":"MT"},"sameAs":["https://www.linkedin.com/company/crmintegrator/"]}</script>
 
@@ -37,258 +37,165 @@
     </a>
     <nav aria-label="Main">
       <ul class="nav-links">
-        <li>
-          <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-drop">Solutions <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
-          <div class="drop" id="nav-drop"><a href="./reorderportal/"><strong>Reorder Portal</strong><span>Self-service B2B reordering from Business Central data</span></a><a href="./actnxt/"><strong>ActNxt</strong><span>Sales AI that tells your team who to contact next, and why</span></a><a href="./fieldservice/"><strong>Field Service</strong><span>Service planning, technician app and reporting, synced with BC</span></a><a href="./relationtracker/"><strong>RelationTracker</strong><span>Goals, playbooks and daily actions for every relationship</span></a><a class="drop-all" href="./solutions/">Compare all solutions</a></div>
-        </li>
+        <li><a href="./oversight/">OverSight</a></li>
         <li><a href="./about/">About</a></li>
         <li><a href="./contact/">Contact</a></li>
         <li><a href="./contact/#faq">FAQ</a></li>
       </ul>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn--primary" href="https://outlook.office.com/bookwithme/user/7934f68a34974ca3ae3ddbffcce64d5a@crm-integrator.com/meetingtype/KTBs9LoqpE27ZrEUK9O9dg2?bookingcode=4f5ae463-2e30-43d9-bfb8-fc95d5c1c092&anonymous&ismsaljsauthenabled&ep=mLinkFromTile" target="_blank" rel="noopener">Book a meeting <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></a>
+      <a class="btn btn--primary" href="https://outlook.office.com/bookwithme/user/7934f68a34974ca3ae3ddbffcce64d5a@crm-integrator.com/meetingtype/KTBs9LoqpE27ZrEUK9O9dg2?bookingcode=4f5ae463-2e30-43d9-bfb8-fc95d5c1c092&anonymous&ismsaljsauthenabled&ep=mLinkFromTile" target="_blank" rel="noopener">Book a demo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Open menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </header>
 <div class="mobile-panel" id="mobile-panel">
-  <p class="label">Solutions</p>
-  <ul class="sub"><li><a href="./reorderportal/">Reorder Portal</a></li><li><a href="./actnxt/">ActNxt</a></li><li><a href="./fieldservice/">Field Service</a></li><li><a href="./relationtracker/">RelationTracker</a></li><li><a href="./solutions/">Compare all solutions</a></li></ul>
   <ul>
     <li><a href="./">Home</a></li>
+    <li><a href="./oversight/">OverSight</a></li>
     <li><a href="./about/">About and team</a></li>
     <li><a href="./contact/">Contact</a></li>
     <li><a href="./contact/#faq">FAQ</a></li>
   </ul>
-  <a class="btn btn--primary" href="https://outlook.office.com/bookwithme/user/7934f68a34974ca3ae3ddbffcce64d5a@crm-integrator.com/meetingtype/KTBs9LoqpE27ZrEUK9O9dg2?bookingcode=4f5ae463-2e30-43d9-bfb8-fc95d5c1c092&anonymous&ismsaljsauthenabled&ep=mLinkFromTile" target="_blank" rel="noopener">Book a meeting <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></a>
+  <a class="btn btn--primary" href="https://outlook.office.com/bookwithme/user/7934f68a34974ca3ae3ddbffcce64d5a@crm-integrator.com/meetingtype/KTBs9LoqpE27ZrEUK9O9dg2?bookingcode=4f5ae463-2e30-43d9-bfb8-fc95d5c1c092&anonymous&ismsaljsauthenabled&ep=mLinkFromTile" target="_blank" rel="noopener">Book a demo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></a>
 </div>
 <main id="main">
 
-<section class="hero">
+<section class="hero hero--3d">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow reveal">For Microsoft Dynamics 365 Business Central</p>
-      <h1 class="display reveal" data-d="1">Make Business Central finally work the way <em>you</em> do.</h1>
-      <p class="lead reveal" data-d="2">We build focused extensions for small and mid-sized businesses that run on Business Central. They use the data you already have to take repetitive work off your team and show them what to do next.</p>
+      <p class="eyebrow reveal">SMB-Integrator presents OverSight</p>
+      <h1 class="display reveal" data-d="1">Run the business, <em>not the chase.</em></h1>
+      <p class="lead reveal" data-d="2">OverSight is the management layer for small and mid-sized businesses. It shows who owns what across your people, suppliers and systems, so you keep control without following up on every detail yourself.</p>
       <div class="btn-row reveal" data-d="3">
-        <a class="plausible-event-name--Click_BookAMeeting btn btn--primary" href="https://outlook.office.com/bookwithme/user/7934f68a34974ca3ae3ddbffcce64d5a@crm-integrator.com/meetingtype/KTBs9LoqpE27ZrEUK9O9dg2?bookingcode=4f5ae463-2e30-43d9-bfb8-fc95d5c1c092&amp;anonymous&amp;ismsaljsauthenabled&amp;ep=mLinkFromTile" target="_blank" rel="noopener">Book a meeting <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></a>
-        <a class="btn btn--ghost" href="./solutions/">Explore the solutions <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="plausible-event-name--Click_BookAMeeting btn btn--primary" href="https://outlook.office.com/bookwithme/user/7934f68a34974ca3ae3ddbffcce64d5a@crm-integrator.com/meetingtype/KTBs9LoqpE27ZrEUK9O9dg2?bookingcode=4f5ae463-2e30-43d9-bfb8-fc95d5c1c092&amp;anonymous&amp;ismsaljsauthenabled&amp;ep=mLinkFromTile" target="_blank" rel="noopener">Book a demo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></a>
+        <a class="btn btn--ghost" href="./oversight/">See how OverSight works <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <div class="hero-note reveal" data-d="3">
-        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3v5M15 3v5M6.5 8h11v3.5a5.5 5.5 0 0 1-11 0zM12 17v4"/></svg> Built directly on Business Central</span>
-        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18.5a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 10a4.3 4.3 0 0 1-.5 8.5z"/></svg> Runs in your own Azure environment</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3v5M15 3v5M6.5 8h11v3.5a5.5 5.5 0 0 1-11 0zM12 17v4"/></svg> Works with your systems. Doesn't replace them.</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 11.5l2 2 4-4"/></svg> Built for managers, not IT departments</span>
       </div>
     </div>
-
-    <div class="system reveal" data-d="2" aria-label="Diagram: four SMB-Integrator extensions connected to Business Central">
-      <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M24 20 C 34 24, 40 38, 50 50"/><path d="M76 26 C 66 30, 60 40, 50 50"/>
-        <path d="M24 78 C 34 74, 40 62, 50 50"/><path d="M76 84 C 66 80, 60 62, 50 50"/>
-        <path class="pulse" d="M24 20 C 34 24, 40 38, 50 50"/><path class="pulse p2" d="M50 50 C 60 40, 66 30, 76 26"/>
-        <path class="pulse p3" d="M24 78 C 34 74, 40 62, 50 50"/><path class="pulse p4" d="M50 50 C 60 62, 66 80, 76 84"/>
-      </svg>
-      <div class="core"><div><small>Your data</small><strong>Business<br>Central</strong></div></div>
-
-      <a class="node n1" href="./reorderportal/">
-        <div class="node-head"><b>Reorder Portal</b><span class="tag tag--teal">Order sent</span></div>
-        <div class="mini-row"><span>Stretch film 20</span><span class="q">45</span></div>
-        <div class="mini-row"><span>PE bag custom</span><span class="q">48</span></div>
-        <div class="mini-btn">Send order</div>
-      </a>
-      <a class="node n2" href="./actnxt/">
-        <div class="node-head"><b>ActNxt</b><span class="tag tag--warn">Alert</span></div>
-        <div class="mini-alert"><b>Contact Customer X</b><br>Purchase volume dropped 25%</div>
-      </a>
-      <a class="node n3" href="./fieldservice/">
-        <div class="node-head"><b>Field Service</b><span class="tag">This week</span></div>
-        <div class="mini-cal" aria-hidden="true"><i class="b"></i><i></i><i class="t"></i><i class="d"></i><i></i><i class="d"></i><i class="b"></i><i class="t"></i></div>
-      </a>
-      <a class="node n4" href="./relationtracker/">
-        <div class="node-head"><b>RelationTracker</b><span class="tag">Today</span></div>
-        <div class="mini-act"><span class="dot dot--r"></span>Going cold: follow up</div>
-        <div class="mini-act"><span class="dot dot--y"></span>Ask for referral</div>
-        <div class="mini-act"><span class="dot dot--g"></span>On track</div>
-      </a>
+    <div class="hero3d reveal" data-d="2" id="hero3d" role="img" aria-label="3D animation of the SMB-Integrator chain logo, with small nodes for people, suppliers and systems orbiting around it">
+      <div class="fallback"><img src="./assets/img/logo-mark.png" width="296" height="144" alt=""></div>
+      <span class="hero3d-tag t1"><span class="dot dot--g"></span>Owner confirmed</span>
+      <span class="hero3d-tag t2"><span class="dot dot--y"></span>Reply pending · 2 of 3</span>
+      <span class="hero3d-tag t3"><span class="dot dot--r"></span>No owner: supplier contract</span>
     </div>
   </div>
 </section>
 
-<section class="section section--stone" aria-labelledby="gap-title">
+<section class="section section--stone" aria-labelledby="problem-title">
   <div class="wrap">
-    <p class="eyebrow reveal">The gap we close</p>
-    <h2 class="h2 measure reveal" id="gap-title">Business Central is powerful. <em>But not perfect.</em></h2>
-    <p class="lead reveal" style="margin-top:20px">Every system has limits. Our extensions close the gap between what Business Central delivers and what your business really needs, so the system keeps up with how fast you move.</p>
-
-    <div class="bridge">
-      <div class="bridge-col reveal">
-        <h3>What Business Central gives you</h3>
-        <ul>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg><span>Your customers, items, prices and delivery addresses</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Sales history, service contracts and the item ledger</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.4-7.5 9.5-4.3-1.1-7.5-4.9-7.5-9.5V6z"/></svg><span>One trusted system of record for the whole business</span></li>
-        </ul>
-      </div>
-      <div class="bridge-link" aria-hidden="true"><img src="./assets/img/logo-mark-sm.png" width="148" height="72" alt=""></div>
-      <div class="bridge-col bridge-col--need reveal" data-d="1">
-        <h3>What your business needs from it</h3>
-        <ul>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Customers who can reorder on their own, without calling sales</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>A clear signal when a customer starts to drift away</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Technicians who report from the field, with no retyping</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="outcomes reveal">
-      <div><b>Less manual work</b>Orders and service reports arrive without anyone retyping them.</div>
-      <div><b>Better customer experience</b>Customers see their own items, prices and addresses.</div>
-      <div><b>Faster operations</b>Planning, dispatch and invoicing in one flow.</div>
-      <div><b>Actionable information</b>Who to contact and why, in plain English.</div>
-      <div><b>More from your data</b>Everything starts from what is already in BC.</div>
+    <p class="eyebrow reveal">The problem</p>
+    <h2 class="h2 measure reveal" id="problem-title">How much of your day goes to making sure <em>others do their work?</em></h2>
+    <p class="lead reveal" style="margin-top:20px">You follow up. You remind people about deadlines. You check whether tasks are done and whether important information got through. Not because it's your job, but because in the end it's your responsibility that things work.</p>
+    <div class="ask-grid">
+      <div class="ask reveal"><p>Who owns the supplier relationship now that Erik has left?</p><span>After an offboarding</span></div>
+      <div class="ask reveal" data-d="1"><p>Did anyone confirm who's responsible for the hosting agreement?</p><span>Before a renewal</span></div>
+      <div class="ask reveal" data-d="2"><p>How many replies are you still waiting on right now?</p><span>Any given Friday</span></div>
     </div>
   </div>
 </section>
 
-<section class="section" id="solutions" aria-labelledby="sol-title">
+<section class="section section--ink" aria-labelledby="phil-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">The philosophy behind it</p>
+    <h2 class="h2 reveal" id="phil-title" style="color:#fff;max-width:18em">Centralised control. <em>Decentralised responsibility.</em></h2>
+    <p class="lead reveal" style="margin-top:20px">Control stays with you. Responsibility for the day-to-day sits with the right people. You shouldn't have to look for the problems. The problems should find their way to you.</p>
+    <div class="principle-grid">
+      <div class="pr reveal"><small>01</small><h3>Clear ownership</h3><p>Every area of responsibility has a clear owner, not whoever happens to remember it.</p></div>
+      <div class="pr reveal" data-d="1"><small>02</small><h3>Visible status</h3><p>See whether an area is under control without having to ask the person responsible.</p></div>
+      <div class="pr reveal" data-d="2"><small>03</small><h3>Follow up on deviations</h3><p>Your attention goes to what needs action, not to everything that already works.</p></div>
+      <div class="pr reveal" data-d="3"><small>04</small><h3>Continuity</h3><p>Knowledge about responsibilities and relationships stays when people change roles or leave.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="modules" aria-labelledby="mod-title">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow reveal">Solutions</p>
-        <h2 class="h2 reveal" id="sol-title">Focused solutions for real-world problems.</h2>
-        <p class="lead reveal">A growing suite of extensions. Each one solves one specific B2B problem, completely and clearly.</p>
+        <p class="eyebrow reveal">What OverSight does</p>
+        <h2 class="h2 reveal" id="mod-title">Three core areas. <em>One clear view.</em></h2>
       </div>
-      <a class="textlink reveal" href="./solutions/">Compare all solutions <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="textlink reveal" href="./oversight/">Explore OverSight <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-
-    <article class="feature-prod reveal">
-      <div class="feature-prod-body">
-        <p class="prod-kicker"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/></svg> Self-service B2B ordering</p>
-        <h3 class="prod-name">Reorder Portal</h3>
-        <p style="margin-top:14px;color:var(--ink-2)">A self-service portal that shows your customers their items, their prices and their delivery points, all from Business Central. No webshop. No maintenance. Just fast, error-free reordering.</p>
-        <dl class="prod-facts">
-          <div><dt>The problem</dt><dd>Salespeople spend their best hours keying in repeat orders.</dd></div>
-          <div><dt>The benefit</dt><dd>Customers reorder in seconds and every order arrives correctly.</dd></div>
-        </dl>
-        <a class="plausible-event-name--Click_ReorderPortal textlink" href="./reorderportal/">See Reorder Portal <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-      <div class="feature-prod-media">
-        <img src="./assets/img/products/reorder-portal-screen.webp" width="1599" height="1400" loading="lazy" alt="Reorder Portal screen for a demo customer: their items, agreed quantities, unit prices, shipping address and a Send Order button">
-      </div>
+    <div class="modules tilt-scene">
+      <article class="module module--flag reveal" data-tilt="5">
+        <p class="m-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 11.5l2 2 4-4"/></svg> Employee Management · Version 1</p>
+        <h3>The account is closed. The responsibilities weren't.</h3>
+        <p>Record who is responsible for what, have it confirmed, and hand it over properly when someone changes role or leaves.</p>
+        <div class="m-ui" aria-hidden="true">
+          <div class="m-row"><span class="m-strike">Microsoft 365 account disabled</span><em>Done</em></div>
+          <div class="m-row"><span>Supplier relationship · Nordline</span><em class="warn">No owner</em></div>
+          <div class="m-row"><span>Purchase approvals in Business Central</span><em>Handed over</em></div>
+          <div class="m-row"><span>Monthly stock review</span><em>Accepted</em></div>
+        </div>
+      </article>
+      <article class="module reveal" data-d="1" data-tilt="5">
+        <p class="m-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg> Supplier Management</p>
+        <h3>One clear view of every supplier.</h3>
+        <p>Who the supplier is, what it costs and who owns the relationship, in one profile. It isn't a procurement system.</p>
+      </article>
+      <article class="module reveal" data-d="2" data-tilt="5">
+        <p class="m-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3L10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg> Communication &amp; Follow-up</p>
+        <h3>Stop chasing. Start knowing.</h3>
+        <p>Send a request and see every answer and every missing reply. Employees and suppliers respond without needing an account.</p>
+      </article>
+    </div>
+    <article class="module module--soon reveal" style="margin-top:20px">
+      <p class="m-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg> Discoveries <span class="badge-soon">Coming later</span></p>
+      <p style="margin:0">Observations you didn't have time to look for: what was found, why it may matter and a suggested action. It learns from your feedback.</p>
     </article>
-
-    <div class="prod-trio">
-      <a class="plausible-event-name--Click_ActNxt prod-card reveal" href="./actnxt/">
-        <div class="art" aria-hidden="true">
-          <div class="art-email"><div class="from"><span>ActNxt alert</span><span>08:02</span></div><b>Contact Customer X today</b><br><span class="muted">Their purchase volume dropped 25%.</span></div>
-        </div>
-        <p class="prod-kicker"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/></svg> Sales AI</p>
-        <h3 class="prod-name">ActNxt</h3>
-        <p>Alerts your team which customer to contact next, and why. Turns BC data into timely alerts for retention, reactivation and growth.</p>
-        <span class="textlink">See ActNxt <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="plausible-event-name--Click_FieldService prod-card reveal" data-d="1" href="./fieldservice/">
-        <div class="art" aria-hidden="true">
-          <div class="art-sched">
-            <span></span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span>
-            <span>Tech A</span><i class="b"></i><i class="b"></i><i></i><i class="d"></i><i></i>
-            <span>Tech B</span><i></i><i class="t"></i><i class="t"></i><i></i><i class="b"></i>
-            <span>Tech C</span><i class="d"></i><i></i><i class="b"></i><i class="t"></i><i></i>
-          </div>
-        </div>
-        <p class="prod-kicker"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 6.5a4 4 0 0 1 5.2-3.8l-2.7 2.7.5 2.6 2.6.5 2.7-2.7a4 4 0 0 1-5.4 5L7.5 20.7a1.9 1.9 0 0 1-2.7-2.7l9.9-9.9a4 4 0 0 1-.2-1.6z"/></svg> Service management</p>
-        <h3 class="prod-name">Field Service</h3>
-        <p>Service operations, technician scheduling and reporting, fully synchronized with your Business Central service contracts.</p>
-        <span class="textlink">See Field Service <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="plausible-event-name--Click_RelationTracker prod-card reveal" data-d="2" href="./relationtracker/">
-        <div class="art" aria-hidden="true">
-          <div class="art-rel">
-            <div><span class="dot dot--r"></span>Follow up after demo<em>Overdue</em></div>
-            <div><span class="dot dot--y"></span>Ask for a testimonial<em>Today</em></div>
-            <div><span class="dot dot--g"></span>Quarterly check-in<em>Next week</em></div>
-          </div>
-        </div>
-        <p class="prod-kicker"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5"/></svg> Relationship management <span class="badge-dev">In development</span></p>
-        <h3 class="prod-name">RelationTracker</h3>
-        <p>For B2B teams who want to be proactive: not just track what happened, but plan where each relationship is going.</p>
-        <span class="textlink">See RelationTracker <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
   </div>
 </section>
 
-<section class="section section--stone" aria-labelledby="why-title">
-  <div class="wrap">
-    <p class="eyebrow reveal">Why SMB-Integrator</p>
-    <h2 class="h2 measure reveal" id="why-title">Three questions every buyer should ask. Here are our answers.</h2>
-    <ol class="why-list" style="margin-top:48px">
-      <li class="reveal"><span class="why-num">01</span><h3>Why trust us?</h3><p>We build directly on Business Central, keep your data in your own environment, and design for long-term stability.</p></li>
-      <li class="reveal"><span class="why-num">02</span><h3>Why buy from us?</h3><p>Our products solve very specific B2B problems better than generic tools can. Each one is built around a single job and does it completely.</p></li>
-      <li class="reveal"><span class="why-num">03</span><h3>Why stay with us?</h3><p>We think in partnerships, not projects. We keep refining what we build based on how customers actually use it.</p></li>
-    </ol>
-    <div class="principles">
-      <div class="principle reveal"><h3 class="h3">Zero effort, high value</h3><p>Every product should deliver a clear benefit with minimal effort from your users.</p></div>
-      <div class="principle reveal" data-d="1"><h3 class="h3">Simple on the surface</h3><p>Clean interfaces on top, sophisticated automation underneath.</p></div>
-      <div class="principle reveal" data-d="2"><h3 class="h3">Your data stays yours</h3><p>Solutions are deployed in your own Azure environment. We do not host customer data.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section section--ink" aria-labelledby="how-title">
-  <div class="wrap">
-    <p class="eyebrow reveal">How it works</p>
-    <h2 class="h2 measure reveal" id="how-title" style="color:#fff">It fits into the system you already run.</h2>
-    <p class="lead reveal" style="margin-top:20px">No new system to learn and no data to move. Each extension reads from and writes back to Business Central, which stays your single source of truth.</p>
-    <div class="steps">
-      <div class="step reveal">
-        <div class="step-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg></div>
-        <small>Step 1</small>
-        <h3>Start from your BC data</h3>
-        <p>Customers, items, pricelists, service contracts and sales history are already in Business Central.</p>
+<section class="section section--stone" id="how" aria-labelledby="how-title">
+  <div class="wrap stack-wrap">
+    <div class="stack-scene reveal" aria-hidden="true">
+      <div class="stack">
+        <div class="layer l1"><span>Business Central</span></div>
+        <div class="layer l2"><span>CRM · Finance</span></div>
+        <div class="layer l3"><span>Email · Contracts</span></div>
+        <div class="layer top">
+          <div class="lt-head"><img src="./assets/img/oversight-wordmark-on-dark.svg" alt="" width="120" height="22"></div>
+          <div class="chip"><b><i></i>People</b>Owners confirmed</div>
+          <div class="chip"><b><i></i>Suppliers</b>One profile each</div>
+          <div class="chip"><b><i></i>Requests</b>2 of 3 replied</div>
+          <div class="chip"><b><i></i>Handovers</b>1 open</div>
+        </div>
       </div>
-      <div class="step reveal" data-d="1">
-        <div class="step-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3v5M15 3v5M6.5 8h11v3.5a5.5 5.5 0 0 1-11 0zM12 17v4"/></svg></div>
-        <small>Step 2</small>
-        <h3>We install the extension</h3>
-        <p>We handle the technical setup, so you are live in days, not months.</p>
-        <ul>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Business Central AL extension, installed and configured</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Azure setup in your own tenant</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Training for the people who will use it</span></li>
-        </ul>
-      </div>
-      <div class="step reveal" data-d="2">
-        <div class="step-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2.5L4.5 13.5H12L11 21.5l8.5-11H12z"/></svg></div>
-        <small>Step 3</small>
-        <h3>Your team acts on it</h3>
-        <p>Customers reorder, salespeople get alerts in their inbox, technicians report from the field. The results flow back into Business Central.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="about-title">
-  <div class="wrap about-split">
-    <div class="portrait-stack reveal" aria-hidden="true">
-      <img class="p1" src="./assets/img/team/lars.webp" width="560" height="764" alt="" loading="lazy">
-      <img class="p2" src="./assets/img/team/rose-ann.webp" width="560" height="764" alt="" loading="lazy">
-      <img class="p3" src="./assets/img/team/mario.webp" width="560" height="552" alt="" loading="lazy">
     </div>
     <div>
-      <p class="eyebrow reveal">Our story</p>
-      <h2 class="h2 reveal" id="about-title">Why we exist.</h2>
-      <p class="pull reveal" style="margin-top:24px">Small and mid-sized businesses shouldn't have to choose between overspending on enterprise systems and settling for fragmented tools.</p>
-      <p class="reveal" style="color:var(--ink-2)">The power of the Dynamics 365 ecosystem is often too costly or complex for the typical Business Central user. We exist to fill that gap, bringing modern, AI-enabled Dynamics-style capabilities to SMBs who already trust Business Central as their operational backbone.</p>
-      <a class="textlink reveal" href="./about/" style="margin-top:12px">About us and the team <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="eyebrow reveal">How it works</p>
+      <h2 class="h2 reveal" id="how-title">Works with your systems. <em>Doesn't replace them.</em></h2>
+      <p class="lead reveal" style="margin-top:20px">Your specialist systems keep doing their job. OverSight sits on top as the management layer and gives you the view across them.</p>
+      <ul class="stack-legend reveal">
+        <li><i style="background:var(--os-navy)"></i><span><b>OverSight</b>: who owns what, what's waiting and what has no owner.</span></li>
+        <li><i style="background:#F1ECE4;border:1px solid var(--line)"></i><span><b>Your tools</b>: email, contract archive, the places knowledge is scattered today.</span></li>
+        <li><i style="background:#D9CFBF"></i><span><b>Your ERP and CRM</b>: Business Central and the systems you already trust.</span></li>
+      </ul>
     </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="why-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">Why SMB-Integrator</p>
+    <h2 class="h2 measure reveal" id="why-title">Built by people who know <em>how SMBs actually run.</em></h2>
+    <ol class="why-list" style="margin-top:48px">
+      <li class="reveal"><span class="why-num">01</span><h3>Why trust us?</h3><p>We know Business Central and the systems around it, and we design for long-term stability.</p></li>
+      <li class="reveal"><span class="why-num">02</span><h3>Why buy from us?</h3><p>We solve one specific problem well, instead of building a mediocre version of five tools.</p></li>
+      <li class="reveal"><span class="why-num">03</span><h3>Why stay with us?</h3><p>We think in partnerships, not projects, and keep refining what we build based on how customers actually use it.</p></li>
+    </ol>
   </div>
 </section>
 
 <section class="section section--stone" aria-labelledby="quotes-title">
   <div class="wrap">
     <p class="eyebrow reveal">What people are saying</p>
-    <h2 class="h2 reveal" id="quotes-title" style="margin-bottom:48px">Trusted by the people we work with.</h2>
+    <h2 class="h2 reveal" id="quotes-title" style="margin-bottom:48px">Trusted by the people <em>we work with.</em></h2>
     <div class="quotes">
       <figure class="quote reveal">
         <div class="quote-mark" aria-hidden="true">&ldquo;</div>
@@ -309,30 +216,19 @@
   </div>
 </section>
 
-<section class="section" id="faq" aria-labelledby="faq-title">
-  <div class="wrap faq-wrap">
-    <div>
-      <p class="eyebrow reveal">FAQ</p>
-      <h2 class="h2 reveal" id="faq-title">Frequently asked questions.</h2>
-      <p class="reveal muted" style="margin-top:18px">Can't find your answer? <a href="./contact/">Get in touch</a>.</p>
+<section class="section" aria-labelledby="about-title">
+  <div class="wrap about-split">
+    <div class="portrait-stack reveal" aria-hidden="true">
+      <img class="p1" src="./assets/img/team/lars.webp" width="560" height="764" alt="" loading="lazy">
+      <img class="p2" src="./assets/img/team/rose-ann.webp" width="560" height="764" alt="" loading="lazy">
+      <img class="p3" src="./assets/img/team/mario.webp" width="560" height="552" alt="" loading="lazy">
     </div>
-    <div class="faq reveal">
-      <details>
-        <summary>What does SMB-Integrator do?</summary>
-        <div class="ans"><p>We develop intelligent extensions exclusively for Microsoft Dynamics 365 Business Central. Our aim is to make Business Central a more human system: one that anticipates needs, reduces friction and turns existing data into clear action for small and mid-sized organizations.</p></div>
-      </details>
-      <details>
-        <summary>Where is my data stored?</summary>
-        <div class="ans"><p>All SMB-Integrator solutions are deployed in the customer's own Azure environment. We do not host customer data. This gives you complete data ownership, supports GDPR compliance and keeps your data within the EU.</p></div>
-      </details>
-      <details>
-        <summary>What is your design approach?</summary>
-        <div class="ans"><p>Simplicity, purpose and deep integration with Business Central. We follow the principle of "Zero Effort, High Value": every product should deliver a measurable benefit with minimal user involvement. Clean interfaces on top, sophisticated automation underneath. Deceptively simple, surprisingly powerful.</p></div>
-      </details>
-      <details>
-        <summary>Who are your customers?</summary>
-        <div class="ans"><p>Small and medium-sized enterprises that rely on Microsoft Dynamics 365 Business Central as their operational backbone, and want to get more value from their existing data without added complexity.</p></div>
-      </details>
+    <div>
+      <p class="eyebrow reveal">Our story</p>
+      <h2 class="h2 reveal" id="about-title">Why we exist.</h2>
+      <p class="pull reveal" style="margin-top:24px">Small and mid-sized businesses shouldn't have to choose between overspending on enterprise systems and settling for fragmented tools.</p>
+      <p class="reveal" style="color:var(--ink-2)">We help SMBs that already run on Microsoft Dynamics 365 Business Central get more from the systems they have. OverSight is the result: a simple layer that turns scattered responsibility into clear ownership.</p>
+      <a class="textlink reveal" href="./about/" style="margin-top:12px">About us and the team <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
 </section>
@@ -341,10 +237,10 @@
   <div class="wrap">
     <div class="cta-band reveal">
       <div>
-        <h2 class="h2">Business Central, without the compromises.</h2>
-        <p style="margin:18px 0 28px">Tell us where Business Central slows your team down. In a short meeting we'll show you what's possible.</p>
+        <h2 class="h2">How dependent is your business <em>on your daily involvement?</em></h2>
+        <p style="margin:18px 0 28px">Let's talk about which parts of your work should be able to run without your constant attention.</p>
         <div class="btn-row">
-          <a class="plausible-event-name--Click_RequestADemo_A btn btn--light" href="https://outlook.office.com/bookwithme/user/7934f68a34974ca3ae3ddbffcce64d5a@crm-integrator.com/meetingtype/KTBs9LoqpE27ZrEUK9O9dg2?bookingcode=4f5ae463-2e30-43d9-bfb8-fc95d5c1c092&amp;anonymous&amp;ismsaljsauthenabled&amp;ep=mLinkFromTile" target="_blank" rel="noopener">Book a meeting <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></a>
+          <a class="plausible-event-name--Click_RequestADemo_A btn btn--light" href="https://outlook.office.com/bookwithme/user/7934f68a34974ca3ae3ddbffcce64d5a@crm-integrator.com/meetingtype/KTBs9LoqpE27ZrEUK9O9dg2?bookingcode=4f5ae463-2e30-43d9-bfb8-fc95d5c1c092&amp;anonymous&amp;ismsaljsauthenabled&amp;ep=mLinkFromTile" target="_blank" rel="noopener">Book a demo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></a>
           <a class="plausible-event-name--Click_Contact btn btn--ghost" href="./contact/">Other ways to reach us</a>
         </div>
       </div>
@@ -363,11 +259,11 @@
     <div class="footer-grid">
       <div>
         <a class="footer-brand" href="./"><span class="chip"><img src="./assets/img/logo-mark-sm.png" width="148" height="72" alt=""></span><span class="brand-word"><b>SMB</b><span>-INTEGRATOR</span></span></a>
-        <p>Extensions that make Microsoft Dynamics 365 Business Central work the way your business does.</p>
+        <p>We build OverSight: the management layer that gives leaders control without chasing every detail.</p>
       </div>
       <div>
-        <h2>Solutions</h2>
-        <ul><li><a href="./reorderportal/">Reorder Portal</a></li><li><a href="./actnxt/">ActNxt</a></li><li><a href="./fieldservice/">Field Service</a></li><li><a href="./relationtracker/">RelationTracker</a></li><li><a href="./solutions/">All solutions</a></li></ul>
+        <h2>Product</h2>
+        <ul><li><a href="./oversight/">OverSight</a></li><li><a href="./oversight/#modules">Modules</a></li><li><a href="./oversight/#how">How it works</a></li><li><a href="https://outlook.office.com/bookwithme/user/7934f68a34974ca3ae3ddbffcce64d5a@crm-integrator.com/meetingtype/KTBs9LoqpE27ZrEUK9O9dg2?bookingcode=4f5ae463-2e30-43d9-bfb8-fc95d5c1c092&anonymous&ismsaljsauthenabled&ep=mLinkFromTile" target="_blank" rel="noopener">Book a demo</a></li></ul>
       </div>
       <div>
         <h2>Company</h2>
@@ -396,5 +292,7 @@
   </div>
 </footer>
 <script src="./assets/js/site.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="./assets/js/hero3d.js" defer></script>
 </body>
 </html>
