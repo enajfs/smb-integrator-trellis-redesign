@@ -52,6 +52,37 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
+  // 3D layer stack opens when it scrolls into view
+  document.querySelectorAll('.stack').forEach(function (st) {
+    if (reduce || !('IntersectionObserver' in window)) { st.classList.add('is-open'); return; }
+    var o = new IntersectionObserver(function (en) { en.forEach(function (e) { st.classList.toggle('is-open', e.isIntersecting); }); }, { threshold: 0.35 });
+    o.observe(st);
+  });
+
+  // Pointer tilt for 3D panels and module cards
+  if (!reduce && window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('[data-tilt]').forEach(function (el) {
+      var base = el.getAttribute('data-tilt-base') || '';
+      var max = parseFloat(el.getAttribute('data-tilt')) || 8;
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = 'rotateY(' + (x * max) + 'deg) rotateX(' + (-y * max) + 'deg)';
+      });
+      el.addEventListener('pointerleave', function () { el.style.transform = base; });
+    });
+    var stack = document.querySelector('.stack');
+    var scene = document.querySelector('.stack-scene');
+    if (stack && scene) {
+      scene.addEventListener('pointermove', function (e) {
+        var r = scene.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        stack.style.transform = 'rotateX(' + (58 - y * 14) + 'deg) rotateZ(' + (-38 + x * 18) + 'deg)';
+      });
+      scene.addEventListener('pointerleave', function () { stack.style.transform = ''; });
+    }
+  }
+
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();
