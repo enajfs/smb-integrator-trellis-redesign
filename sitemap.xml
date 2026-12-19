@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://smb-integrator.com/about/</loc><priority>0.8</priority></url>
   <url><loc>https://smb-integrator.com/contact/</loc><priority>0.8</priority></url>
+  <url><loc>https://smb-integrator.com/da/</loc><priority>1.0</priority></url>
+  <url><loc>https://smb-integrator.com/da/kontakt/</loc><priority>0.8</priority></url>
+  <url><loc>https://smb-integrator.com/da/om/</loc><priority>0.8</priority></url>
+  <url><loc>https://smb-integrator.com/da/oversight/</loc><priority>0.8</priority></url>
+  <url><loc>https://smb-integrator.com/da/privatliv/</loc><priority>0.3</priority></url>
   <url><loc>https://smb-integrator.com/</loc><priority>1.0</priority></url>
   <url><loc>https://smb-integrator.com/oversight/</loc><priority>0.8</priority></url>
+  <url><loc>https://smb-integrator.com/privacy/</loc><priority>0.3</priority></url>
 </urlset>
