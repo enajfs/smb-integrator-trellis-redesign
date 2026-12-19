@@ -1,21 +1,40 @@
 /* 3D hero: the SMB-Integrator chain mark as two interlocking metal links,
-   with OverSight "nodes" orbiting. Three.js r128 (loaded from cdnjs before this file).
-   Falls back to the flat logo if WebGL is missing; renders one still frame under reduced motion. */
+   with OverSight "nodes" orbiting.
+   Performance: a pre-rendered still image shows first. Three.js (self-hosted) is only
+   downloaded on desktop-size screens with a pointer, without "reduce motion",
+   and only once the hero is on screen. Phones and reduced-motion users keep the still. */
 (function () {
   var host = document.getElementById('hero3d');
   if (!host) return;
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function fallback() { host.classList.add('is-fallback'); }
-  if (!window.THREE) return fallback();
+  var mq = window.matchMedia ? window.matchMedia.bind(window) : function () { return { matches: false }; };
+  var reduce = mq('(prefers-reduced-motion: reduce)').matches;
+  var desktop = mq('(min-width: 900px)').matches && mq('(hover: hover) and (pointer: fine)').matches;
+  if (reduce || !desktop || !('IntersectionObserver' in window)) return;
+
+  var started = false;
+  var io = new IntersectionObserver(function (en) {
+    if (!en[0].isIntersecting || started) return;
+    started = true; io.disconnect();
+    if (window.THREE) return init();
+    var sc = document.createElement('script');
+    sc.src = host.getAttribute('data-three');
+    sc.async = true;
+    sc.onload = init;
+    document.head.appendChild(sc);
+  }, { rootMargin: '100px' });
+  io.observe(host);
+
+  function init() {
+  if (!window.THREE) return;
   var THREE = window.THREE;
   var canvas = document.createElement('canvas');
   var gl = canvas.getContext('webgl2') || canvas.getContext('webgl');
-  if (!gl) return fallback();
+  if (!gl) return;
 
   var renderer;
   try {
     renderer = new THREE.WebGLRenderer({ canvas: canvas, context: gl, antialias: true, alpha: true });
-  } catch (e) { return fallback(); }
+  } catch (e) { return; }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.outputEncoding = THREE.sRGBEncoding;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -141,5 +160,6 @@
     })();
   }
   host.classList.add('is-ready');
-  if (reduce) frame(0.8); else loop();
+  loop();
+  }
 })();
